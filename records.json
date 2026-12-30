@@ -1,0 +1,58 @@
+[
+    {
+        "name": "Aruzhan Sadykova",
+        "category": "league",
+        "status": "won",
+        "value": 18,
+        "code": "LEA-101"
+    },
+    {
+        "name": "Dias Bekov",
+        "category": "friendly",
+        "status": "lost",
+        "value": 7,
+        "code": "FRI-102"
+    },
+    {
+        "name": "Aruzhan Sadykova",
+        "category": "league",
+        "status": "lost",
+        "value": 12,
+        "code": "LEA-103"
+    },
+    {
+        "name": "Mira Omarova",
+        "category": "friendly",
+        "status": "won",
+        "value": 24,
+        "code": "FRI-104"
+    },
+    {
+        "name": "Timur Aliyev",
+        "category": "league",
+        "status": "won",
+        "value": 10,
+        "code": "LEA-105"
+    },
+    {
+        "name": "Dias Bekov",
+        "category": "league",
+        "status": "won",
+        "value": 15,
+        "code": "LEA-106"
+    },
+    {
+        "name": "Mira Omarova",
+        "category": "friendly",
+        "status": "lost",
+        "value": 5,
+        "code": "FRI-107"
+    },
+    {
+        "name": "Nurlan Iskakov",
+        "category": "league",
+        "status": "lost",
+        "value": 20,
+        "code": "LEA-108"
+    }
+]

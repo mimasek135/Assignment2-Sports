@@ -1,0 +1,8 @@
+Aruzhan Sadykova;league;won;18;LEA-101
+Dias Bekov;friendly;lost;7;FRI-102
+Aruzhan Sadykova;league;lost;12;LEA-103
+Mira Omarova;friendly;won;24;FRI-104
+Timur Aliyev;league;won;10;LEA-105
+Dias Bekov;league;won;15;LEA-106
+Mira Omarova;friendly;lost;5;FRI-107
+Nurlan Iskakov;league;lost;20;LEA-108

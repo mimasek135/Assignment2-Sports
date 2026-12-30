@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+username.json
+summary.txt
+training.txt
